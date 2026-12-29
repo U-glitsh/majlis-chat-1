@@ -1,0 +1,87 @@
+:root {
+  /* Typography */
+  --font-sans: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+
+  /* Dynamic Theme Surfaces (Default: العنبر والليل — Slate & Teal) */
+  --bg-canvas: #0d1217;
+  --bg-rail: #090d11;
+  --bg-sidebar: #121820;
+  --bg-surface: #171f29;
+  --bg-elevated: #1e2835;
+  --bg-hover: #233040;
+  --bg-input: #0f151b;
+
+  /* Text */
+  --text-primary: #edf2f7;
+  --text-secondary: #9aa8b8;
+  --text-muted: #6c7c8e;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  /* Brand & Coin Accents */
+  --accent: #14b8a6;
+  --accent-hover: #2dd4bf;
+  --accent-soft: rgba(20, 184, 166, 0.14);
+  --accent-contrast: #071715;
+  --coin: #e6b44c;
+  --coin-soft: rgba(230, 180, 76, 0.14);
+
+  /* Chat bubbles */
+  --msg-own-bg: #133535;
+  --msg-own-text: #ecfbf8;
+  --chat-doodle-color: color-mix(in srgb, var(--accent) 48%, var(--text-secondary));
+  --chat-doodle-opacity: 0.09;
+
+  /* Semantic */
+  --success: #22c55e;
+  --success-soft: rgba(34, 197, 94, 0.14);
+  --warning: #f59e0b;
+  --warning-soft: rgba(245, 158, 11, 0.14);
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --info: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.14);
+
+  /* Rarity */
+  --rarity-common: #94a3b8;
+  --rarity-rare: #38bdf8;
+  --rarity-epic: #f59e0b;
+  --rarity-legendary: #f5c542;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.16);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.22);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.34);
+
+  /* Layout (symmetric flanking panes & centered reading column) */
+  --rail-width: 72px;
+  --sidebar-width: 258px;
+  --drawer-width: 258px;
+  --topbar-height: 64px;
+  --dock-height: 66px;
+  --chat-max-width: 860px;
+  --mobile-nav-height: 60px;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms var(--ease);
+  --t-med: 240ms var(--ease);
+}
+
+html[data-theme-mode="light"] {
+  --chat-doodle-color: color-mix(in srgb, var(--accent) 44%, var(--text-primary));
+  --chat-doodle-opacity: 0.08;
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.09);
+  --shadow-lg: 0 18px 48px rgba(15, 23, 42, 0.14);
+}

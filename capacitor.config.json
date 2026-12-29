@@ -1,0 +1,9 @@
+{
+  "appId": "com.majlis.chat",
+  "appName": "مجلس",
+  "webDir": "public",
+  "server": {
+    "url": "https://majles-chat.vercel.app",
+    "cleartext": false
+  }
+}
